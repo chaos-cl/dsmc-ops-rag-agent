@@ -1,0 +1,13 @@
+{
+  "doc_count": 21,
+  "chunk_count": 87,
+  "domains": {
+    "architecture": 3,
+    "troubleshooting": 5,
+    "code_logic": 4,
+    "ops": 4,
+    "sql": 5
+  },
+  "max_chunk_chars": 2241,
+  "avg_chunk_chars": 654.5
+}
